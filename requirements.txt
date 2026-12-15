@@ -1,0 +1,9 @@
+# Python 3.12 / Windows. Direct dependencies only.
+# torch reports 2.15.0+cpu at runtime; its installed distribution is 2.15.0.
+torch==2.15.0
+transformers==5.27.1
+datasets==5.2.0
+scikit-learn==1.9.1
+numpy==2.5.3
+matplotlib==3.10.9
+tqdm==4.70.1

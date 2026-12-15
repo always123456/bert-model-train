@@ -1,0 +1,32 @@
+# Python 与本地开发环境
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.env
+
+# 只保留目录骨架，不提交训练数据、模型缓存和运行结果
+/data/*
+!/data/ChnSentiCorp/
+/data/ChnSentiCorp/*
+!/data/ChnSentiCorp/.gitkeep
+/models/*
+!/models/bert-base-chinese/
+/models/bert-base-chinese/*
+!/models/bert-base-chinese/.gitkeep
+/checkpoints/*
+!/checkpoints/best_model/
+/checkpoints/best_model/*
+!/checkpoints/best_model/.gitkeep
+/logs/*
+!/logs/.gitkeep
+/results/*
+!/results/.gitkeep
+
+# 防止散落在输出目录之外的权重、日志被误提交
+*.pt
+*.pth
+*.safetensors
+pytorch_model*.bin
+*.log
